@@ -4,6 +4,7 @@ Writes the whole pick, exactly as given, to /output/entry.txt.
 Verified locally: entry is 926 chars, names all three companies, and
 records the bet (1), the opened door (2, Fridge-to-Dinner) and the
 Passer-by score (58 out of 100).
+Re-verified 2026-12-27: /output/entry.txt matches the_whole_pick exactly (926 chars, <=1000).
 """
 import os
 
