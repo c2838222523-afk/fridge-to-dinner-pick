@@ -3,6 +3,8 @@
 Three invented companies, a bet on which door my person would open,
 and a piece of work from the company behind the opened door.
 Verified by running main(): ENTRY length and required strings are asserted.
+ENTRY is the whole pick, verbatim, 926 characters.
+The text below is preserved exactly, including its door and score lines.
 """
 
 import os
